@@ -1,9 +1,12 @@
 Welcome to the thu-da-robotics.github.io wiki!
 
-## 添加 Publication
+## 维护 Publication
 
 在 `_bibliography/papers.bib` 中增加相应条目即可。
-建议加入一个头图，放在 `assets/img/publication_preview` 下，在 bibtex 中仿照现有条目引入。
+建议加入一个头图，放在 `assets/img/publication_preview` 下，在 bibtex 中仿照现有条目引入。图片大小尽量不要超过3MB，否则网页加载很慢。
+
+## 维护 Project
+Project头图大小尽量不要超过3MB，否则网页加载很慢。可以使用静态图。
 
 ## 引用图像和视频
 
