@@ -1,5 +1,10 @@
 Welcome to the thu-da-robotics.github.io wiki!
 
+## 本地渲染
+* 安装docker
+* 在repo根目录运行```docker compose -f docker-compose-slim.yml up```
+* 等到终端显示```Server address: http://0.0.0.0:8080```，即可在该地址查看网页
+
 ## 提交更改
 
 `master` 分支被保护规则锁定，不能直接 commit。
