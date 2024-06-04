@@ -1,16 +1,33 @@
 Welcome to the thu-da-robotics.github.io wiki!
 
-## 本地渲染
+## 代码格式检查
+网页代码需要通过 Prettier 的代码格式检查。
+
+安装：
+* VSCode 安装 Prettier 插件
+* VSCode 终端运行 npm install
+
+使用：[Ref](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+1. CMD/CTRL + Shift + P -> Format Document
+OR
+1. Select the text you want to Prettify
+2. CMD + Shift + P -> Format Selection
+
+还可以设置成点击保存即自动重排格式：File -> Preferences -> Settings -> 搜索'format' -> 勾选 Editor: Format On Save 
+
+## 本地渲染网页
 * 安装docker
-* 在repo根目录运行```docker compose -f docker-compose-slim.yml up```
-* 等到终端显示```Server address: http://0.0.0.0:8080```，即可在该地址查看网页
+* 在repo根目录运行 ```docker compose -f docker-compose-slim.yml up```
+* 等到终端显示 ```Server address: http://0.0.0.0:8080```，即可在该地址查看网页
 
 ## 提交更改
 
 `master` 分支被保护规则锁定，不能直接 commit。
 请 fork 出一个新分支，做出更改后提交 pull request。
 
-请确保自己的提交中不包含 `Gemfile.lock` 和 `package-lock.json` 两个包管理器的版本锁定文件，否则会影响在线编译。
+（请确保自己的提交中不包含 `Gemfile.lock` 和 `package-lock.json` 两个包管理器的版本锁定文件，否则会影响在线编译）
+
+提交pull request后需要另一个人review并approve。
 
 ## 添加 Publication
 
