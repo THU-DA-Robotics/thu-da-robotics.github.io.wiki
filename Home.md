@@ -1,5 +1,7 @@
 Welcome to the thu-da-robotics.github.io wiki!
 
+> 文档正逐步迁移至 https://thu-irml.feishu.cn/wiki/NjKmweV7Zi4PPskLlmScQq9Ynbd?from=from_copylink
+
 ## 提交更改
 
 `master` 分支被保护规则锁定，不能直接 commit。
@@ -43,9 +45,7 @@ OR
 还可以设置成点击保存即自动重排格式：File -> Preferences -> Settings -> 搜索'format' -> 勾选 Editor: Format On Save 
 
 ## 本地渲染网页
-* 安装docker
-* 在repo根目录运行 ```docker compose -f docker-compose-slim.yml up```
-* 等到终端显示 ```Server address: http://0.0.0.0:8080```，即可在该地址查看网页
 
+参见 https://thu-irml.feishu.cn/wiki/NjKmweV7Zi4PPskLlmScQq9Ynbd?from=from_copylink
 
 
