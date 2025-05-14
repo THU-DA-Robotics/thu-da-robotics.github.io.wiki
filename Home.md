@@ -32,7 +32,7 @@ Project头图大小尽量不要超过2MB，否则网页加载很慢。可以使�
 
 安装：
 * VSCode 安装 Prettier 插件
-* VSCode 终端运行 npm install
+* VSCode 终端运行 `npm install --save-dev prettier  # Local project install`
 
 使用：[Ref](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 1. CMD/CTRL + Shift + P -> Format Document
